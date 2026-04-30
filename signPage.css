@@ -1,0 +1,39 @@
+.content{
+	  margin: 100px auto;
+          text-align: center;
+          border: solid black;
+          width: 450px;
+          height: 300px;
+          border-radius: 12px;
+          background-image: url(sign.jpg);
+}
+
+h1{
+	color: white;
+}
+
+.labelClass1{
+		margin-right: 12px;
+                color: white;
+}
+
+.labelClass2{
+		margin-right: 22px;
+                color: white;
+}
+
+.labelClass3{
+		margin-right: 20px;
+                color: white;
+}
+
+.labelClass4{
+		margin-right: 43px;
+                color: white;
+}
+
+button{
+	margin-top: 18px;
+       font-size: x-large;
+       border-radius: 15px;
+}
